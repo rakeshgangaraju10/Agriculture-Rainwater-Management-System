@@ -1,0 +1,16 @@
+body {
+    font-family: Arial;
+    margin: 40px;
+}
+
+h1 {
+    color: green;
+}
+
+a {
+    text-decoration: none;
+    padding: 10px;
+    background: green;
+    color: white;
+    border-radius: 5px;
+}

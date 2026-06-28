@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Report</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <h1>Rainwater Report</h1>
+
+    <!-- Rainfall Chart -->
+    <img src="{{ url_for('static', filename='image/rainfall-chart.jpg') }}"
+         width="500">
+
+    <br><br>
+
+    <!-- Water Tank Image -->
+    <img src="{{ url_for('static', filename='image/water-tank.jpg') }}"
+         width="400">
+
+    <br><br>
+
+    <h3>Total Rainfall: {{ total }} mm</h3>
+
+    <h3>{{ suggestion }}</h3>
+
+    {{ tables|safe }}
+
+</body>
+</html>

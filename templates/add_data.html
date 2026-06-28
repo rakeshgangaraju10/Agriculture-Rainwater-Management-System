@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Data</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <h2>Add Rainfall Information</h2>
+
+    <!-- Irrigation Image -->
+    <img src="{{ url_for('static', filename='image/irrigation-system.jpg') }}"
+         width="400">
+
+    <br><br>
+
+    <form method="POST">
+
+        Date:
+        <input type="date" name="date"><br><br>
+
+        Village:
+        <input type="text" name="village"><br><br>
+
+        Rainfall (mm):
+        <input type="number" step="0.1" name="rainfall"><br><br>
+
+        Tank Capacity (L):
+        <input type="number" name="tank"><br><br>
+
+        Current Storage (L):
+        <input type="number" name="storage"><br><br>
+
+        Crop:
+        <input type="text" name="crop"><br><br>
+
+        <button type="submit">
+            Save
+        </button>
+
+    </form>
+
+</body>
+</html>

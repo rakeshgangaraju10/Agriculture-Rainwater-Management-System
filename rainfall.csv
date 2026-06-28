@@ -1,0 +1,7 @@
+date_record,village,rainfall_mm,tank_capacity,current_storage,crop_name
+2026-06-01,Davangere,45,10000,4500,Rice
+2026-06-05,Channagiri,60,12000,6200,Maize
+2026-06-10,Harihar,30,8000,3500,Ragi
+2026-06-15,Honnali,80,15000,9000,Sugarcane
+2026-06-20,Davanagere Rural,55,11000,7000,Groundnut
+2026-06-25,Jagalur,40,9000,5000,Cotton
